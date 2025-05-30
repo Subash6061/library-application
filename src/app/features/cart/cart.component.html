@@ -1,0 +1,45 @@
+<mat-card class="burger-card" *ngFor="let item of product; let i = index">
+  <div class="burger-image-container">
+    <img mat-card-image [src]="item.productImage" alt="Cheese Burger">
+  </div>
+
+  <div class="burger-details-container">
+    <mat-card-content>
+      <h2>{{item.name}}</h2>
+      <p class="price">RS.{{item.price}}</p>
+    </mat-card-content>
+
+    <mat-card-actions class="quantity-controls">
+      <button mat-icon-button (click)="decrementQuantity(i)">
+        <mat-icon>remove</mat-icon>
+      </button>
+      <span>{{product[i].quantity}}</span>
+      <button mat-icon-button (click)="incrementQuantity(i)">
+        <mat-icon>add</mat-icon>
+      </button>
+    </mat-card-actions>
+  </div>
+
+  <button mat-icon-button color="warn" (click)="closeCard(i)" class="close-button"
+    aria-label="Example icon button with a heart icon">
+    <mat-icon>close</mat-icon>
+  </button>
+</mat-card>
+
+
+<div class="summary-container">
+  <div class="summary-item">
+    <span class="label">Subtotal</span>
+    <span class="value">RS.{{ subtotal }}</span>
+  </div>
+  <div class="summary-item">
+    <span class="label">Discount</span>
+    <span class="value">RS.{{ discount }}</span>
+  </div>
+  <div class="summary-item total-row">
+    <span class="label total-label">Total</span>
+    <span class="value total-value">RS.{{ total }}</span>
+  </div>
+
+  <button mat-raised-button color="primary" class="buy-now-button" (click)="buyNow()">Buy Now</button>
+</div>

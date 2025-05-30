@@ -1,0 +1,27 @@
+
+
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+
+app-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.main-layout {
+  flex: 1 0 auto;
+}
+
+app-footer {
+  flex-shrink: 0;
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  background: white;
+}

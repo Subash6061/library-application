@@ -1,0 +1,149 @@
+.product-detail-card {
+  display: flex;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  max-width: 900px;
+  margin: 20px auto; 
+  gap: 30px; 
+
+  .product-image-section {
+    flex-shrink: 0; 
+    width: 300px; 
+    height: 300px; 
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; 
+    }
+
+    
+  }
+
+  .product-details-section {
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: flex-start; 
+    color: #333;
+
+    .product-name {
+      font-size: 2em;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .product-price {
+      font-size: 1.5em;
+      font-weight: bold;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+
+
+
+    .quantity-section {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+
+      .quantity-label {
+        font-weight: bold;
+        margin-right: 15px;
+      }
+
+      .quantity-controls {
+        display: flex;
+        align-items: center;
+        background-color: #FFD700; 
+        border-radius: 20px;
+        padding: 4px 8px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        width: 6rem;
+
+        button {
+          width: 36px; 
+          height: 36px;
+          line-height: 36px;
+          min-width: unset; 
+          color: #333;
+        }
+
+        mat-icon {
+          font-size: 24px;
+          width: 24px;
+          height: 24px;
+        }
+
+    
+      }
+    }
+
+
+    .product-description {
+      font-size: 0.95em;
+      line-height: 1.6;
+      color: #666;
+    }
+  }
+
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    align-items: center; 
+    padding: 15px;
+    gap: 20px;
+
+    .product-image-section {
+      width: 250px; 
+      height: 250px;
+    }
+
+    .product-details-section {
+      width: 100%; 
+      align-items: flex-start; 
+    }
+
+    .product-name {
+      font-size: 1.8em;
+    }
+
+    .product-price {
+      font-size: 1.3em;
+    }
+  }
+
+  @media (max-width: 480px) {
+    padding: 10px;
+
+    .product-image-section {
+      width: 200px; 
+      height: 200px;
+    }
+
+    .product-name {
+      font-size: 1.5em;
+    }
+
+    .product-price {
+      font-size: 1.2em;
+    }
+
+    .quantity-section {
+        
+      flex-direction: column; 
+      align-items: flex-start;
+      .quantity-label {
+        margin-right: 0;
+        margin-bottom: 8px;
+      }
+    }
+  }
+}

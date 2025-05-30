@@ -1,0 +1,27 @@
+<mat-card class="product-detail-card" *ngIf="product">
+  <div class="product-image-section">
+    <img [src]="product.productImage" [alt]="product">
+    <mat-icon class="favorite-icon">favorite</mat-icon>
+  </div>
+
+  <div class="product-details-section">
+    <h2 class="product-name">{{ product.name }}</h2>
+    <p class="product-price">RS.{{ product.price}}</p>
+
+    <div class="quantity-section">
+      <span class="quantity-label">Product Quantity</span>
+      <div class="quantity-controls">
+        <button mat-icon-button (click)="handleMinus()" >
+          <mat-icon>remove</mat-icon>
+        </button>
+   <input matInput  class="num" value="0" [(ngModel)]="value" />
+        <button mat-icon-button  (click)="handlePlus()">
+          <mat-icon>add</mat-icon>
+        </button>
+      </div>
+    </div>
+
+    <h3 class="details-title">Product Details</h3>
+    <p class="product-description">{{product.description}}</p>
+    </div>
+</mat-card>
