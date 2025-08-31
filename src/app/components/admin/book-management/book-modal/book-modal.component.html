@@ -1,0 +1,27 @@
+<h2 mat-dialog-title>{{ data.mode === 'add' ? 'Add Book' : 'Edit Book' }}</h2>
+
+<mat-dialog-content>
+  <form [formGroup]="bookForm">
+    <mat-form-field appearance="fill">
+      <mat-label>Title</mat-label>
+      <input matInput formControlName="title" />
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Author</mat-label>
+      <input matInput formControlName="author" />
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Copies</mat-label>
+      <input matInput type="number" formControlName="copies" />
+    </mat-form-field>
+  </form>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+  <button mat-raised-button color="primary" (click)="save()">
+    {{ data.mode === 'add' ? 'Add' : 'Update' }}
+  </button>
+  <button mat-button mat-dialog-close>Cancel</button>
+</mat-dialog-actions>

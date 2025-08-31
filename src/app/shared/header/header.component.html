@@ -1,9 +1,15 @@
-  <mat-toolbar class="toolbar">
-   <button mat-icon-button >
-    <mat-icon>menu</mat-icon>
+<mat-toolbar class="toolbar">
+  <span class="app-title">LIBRARY MANAGEMENT</span>
+
+
+  <button mat-button [matMenuTriggerFor]="userMenu" (click)="clickProfile()">
+    <mat-icon>account_circle</mat-icon>
+    {{ loggedInUser?.name }}
   </button>
-  <span>  {{ productService.currentTitle }}</span>
-  <button mat-icon-button>
-   <mat-icon>notifications</mat-icon>
- </button>
+  <mat-menu #userMenu="matMenu">
+    <button mat-menu-item class="logout" (click)="logout()">
+      <mat-icon>logout</mat-icon>
+      Logout
+    </button>
+  </mat-menu>
 </mat-toolbar>

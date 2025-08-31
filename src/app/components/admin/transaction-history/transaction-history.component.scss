@@ -1,0 +1,48 @@
+.transaction-container {
+  padding: 20px;
+
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .table-wrapper {
+    overflow-x: auto;
+  }
+
+
+
+  mat-paginator {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .left-side {
+    margin-bottom: 20px;
+  }
+
+  .add {
+    background-color: #0dd1bf;
+  }
+
+    table {
+    width: 100%;
+    margin-top: 10px;
+
+    th, td {
+      text-align: left;
+    }
+
+     th {
+    background-color: #0dd1bf;
+    color: white;
+    font-weight: bold;
+  }
+
+    button {
+      margin: 0 5px;
+    }
+  }
+
+}

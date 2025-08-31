@@ -12,26 +12,26 @@
 // Define the palettes for your theme using the Material Design palettes available in palette.scss
 // (imported above). For each palette, you can optionally specify a default, lighter, and darker
 // hue. Available color palettes: https://material.io/design/color/
-$burger-queen-app-primary: mat.define-palette(mat.$indigo-palette);
-$burger-queen-app-accent: mat.define-palette(mat.$pink-palette, A200, A100, A400);
+$library-management-primary: mat.define-palette(mat.$indigo-palette);
+$library-management-accent: mat.define-palette(mat.$pink-palette, A200, A100, A400);
 
 // The warn palette is optional (defaults to red).
-$burger-queen-app-warn: mat.define-palette(mat.$red-palette);
+$library-management-warn: mat.define-palette(mat.$red-palette);
 
 // Create the theme object. A theme consists of configurations for individual
 // theming systems such as "color" or "typography".
-$burger-queen-app-theme: mat.define-light-theme((
+$library-management-theme: mat.define-light-theme((
   color: (
-    primary: $burger-queen-app-primary,
-    accent: $burger-queen-app-accent,
-    warn: $burger-queen-app-warn,
+    primary: $library-management-primary,
+    accent: $library-management-accent,
+    warn: $library-management-warn,
   )
 ));
 
 // Include theme styles for core and each component used in your app.
 // Alternatively, you can import and @include the theme mixins for each component
 // that you are using.
-@include mat.all-component-themes($burger-queen-app-theme);
+@include mat.all-component-themes($library-management-theme);
 
 /* You can add global styles to this file, and also import other style files */
 

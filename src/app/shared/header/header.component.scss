@@ -4,20 +4,15 @@
   align-items: center;
   flex-wrap: wrap; 
   padding: 0 16px;
-background: #FFD700;
+background: #0dd1bd3d
 }
 
-@media (max-width: 600px) {
-
-  .toolbar {
-    flex-direction: row;
-    align-items: flex-start;
-    
-  }
-
-span{
-display: flex;
-  flex-direction: row;
+.app-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000000;
 }
 
-}
+
+
+

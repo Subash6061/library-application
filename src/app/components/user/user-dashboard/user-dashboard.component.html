@@ -1,0 +1,32 @@
+<div class="dashboard-container">
+  <div class="cards">
+
+
+    <mat-card class="dashboard-card">
+      <mat-card-title>Total Borrowed Books</mat-card-title>
+      <mat-card-content>{{ borrowedBooks.length }}</mat-card-content>
+    </mat-card>
+
+
+    <mat-card class="dashboard-card">
+      <mat-card-title>Borrow Limit</mat-card-title>
+      <mat-card-content>{{ borrowLimit - borrowedBooks.length }}</mat-card-content>
+    </mat-card>
+
+   
+    <mat-card class="dashboard-card" >
+      <mat-card-title>Borrow Books</mat-card-title>
+      <mat-card-content>Click to borrow new books</mat-card-content>
+         <button mat-button (click)="navigateToBorrow()" [disabled]="!disableBorrowing">View</button>
+    </mat-card>
+
+
+    <mat-card class="dashboard-card" (click)="navigateToBorrowed()" >
+      <mat-card-title>Borrowed Books</mat-card-title>
+      <mat-card-content>Click to view your borrowed books</mat-card-content>
+   
+    </mat-card>
+
+
+  </div>
+</div>

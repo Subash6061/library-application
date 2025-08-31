@@ -1,0 +1,57 @@
+.admin-section {
+  width: 90%;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+
+.table-container {
+  overflow-x: auto;
+}
+
+.full-width {
+  width: 100%;
+}
+
+mat-paginator {
+  align-self: flex-end;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+table {
+  width: 100%;
+  margin-top: 10px;
+
+  th,
+  td {
+    text-align: left;
+  }
+
+  th {
+    background-color: #0dd1bf;
+    color: white;
+    font-weight: bold;
+  }
+
+  button {
+    margin: 0 5px;
+  }
+}
+
+.left-side {
+  margin-bottom: 20px;
+}
+
+
+.add {
+  background-color: #0dd1bf;
+}

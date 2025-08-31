@@ -1,0 +1,67 @@
+{
+  "users": [
+    {
+      "id": "3f9c",
+      "name": "subash",
+      "email": "subash@gmail.com",
+      "password": "subash",
+      "role": "ADMIN"
+    },
+    {
+      "id": "05a8",
+      "name": "subash",
+      "email": "subash@gmail.com",
+      "password": "subash",
+      "role": "ADMIN"
+    },
+    {
+      "id": "e21b",
+      "name": "sadasd",
+      "email": "dsasadsd@gmail.com",
+      "password": "sdasd",
+      "role": "ADMIN"
+    },
+    {
+      "id": "4b7d",
+      "name": "sharan",
+      "email": "sharan@gmail.com",
+      "password": "sharan",
+      "role": "USER"
+    },
+    {
+      "id": "ad44",
+      "name": "sss",
+      "email": "sssaf@hg.com",
+      "password": "sdsdssaf",
+      "role": "ADMIN"
+    },
+    {
+      "id": "c517",
+      "name": "subashsharan",
+      "email": "subah@gmail.com",
+      "password": "asdasd",
+      "role": "ADMIN"
+    }
+  ],
+  "books": [
+    {
+      "id": "9cd9",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "copies": 8
+    },
+    {
+      "id": "f3e3",
+      "title": "assd",
+      "author": "asdasd",
+      "copies": 4
+    },
+    {
+      "id": "e9cf",
+      "title": "dds",
+      "author": "sdsddss",
+      "copies": 4
+    }
+  ],
+  "transactions": []
+}
